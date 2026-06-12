@@ -93,6 +93,29 @@ The app will be served from:
 http://127.0.0.1:5000
 ```
 
+## Vercel Deployment
+
+This project includes `vercel.json` and `api/index.js` so Vercel can serve both the React app and the Express API.
+
+For Vercel, set these project settings:
+
+| Setting | Value |
+| --- | --- |
+| Build Command | `npm run build` |
+| Output Directory | `client/dist` |
+| Install Command | `npm install` |
+
+Add these environment variables in the Vercel dashboard:
+
+```env
+JWT_SECRET=your-secure-production-secret
+DATABASE_MODE=mongodb
+MONGO_URI=your-mongodb-atlas-uri
+REDIS_MODE=memory
+```
+
+`DATABASE_MODE=mongodb` is recommended for deployment because Vercel serverless functions do not keep in-memory users reliably between requests.
+
 ## Available Scripts
 
 | Command | Description |
