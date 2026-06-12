@@ -1,0 +1,65 @@
+12345-task completed at-1727318675266
+{"timestamp":"2026-05-23T19:07:28.282Z","level":"error","message":"Unhandled request error","requestId":"c711bf40-e6ba-4df6-85c6-5f28e486215f","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:09:57.506Z","level":"error","message":"Unhandled request error","requestId":"f480a558-968b-4371-ae36-3c6dc8086f64","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:12:15.740Z","level":"error","message":"Unhandled request error","requestId":"d9861c59-c8d4-4809-a216-5dfcf9b0768f","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:12:46.709Z","level":"info","message":"Primary process started","pid":14040,"workers":1}
+{"timestamp":"2026-05-23T19:12:47.757Z","level":"info","message":"Worker started","pid":22100,"port":5050}
+{"timestamp":"2026-05-23T19:12:49.404Z","level":"error","message":"Unhandled request error","requestId":"f288ba2b-ed5e-408f-8e09-ce07a2277fbe","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:17:14.381Z","level":"error","message":"Unhandled request error","requestId":"9f08cf86-1b4b-478a-93ee-21ca7cefbff3","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:19:59.509Z","level":"error","message":"Unhandled request error","requestId":"b6d4c626-fb83-4748-ae8a-e04c9eb69dee","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:22:26.476Z","level":"error","message":"Unhandled request error","requestId":"5f48bca3-9129-4280-93cf-5e0cbc7770c8","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:27:57.986Z","level":"error","message":"Unhandled request error","requestId":"c8413d64-e1e2-432f-880b-bd2b95fa15e1","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:35:27.346Z","level":"error","message":"Unhandled request error","requestId":"530ac707-75fe-422b-a022-611d3bda58c4","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:44:47.096Z","level":"error","message":"Unhandled request error","requestId":"3d4d3e01-0309-4c4f-94cc-220ce1fd68c7","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T19:46:18.296Z","level":"info","message":"Starting in single-process mode","pid":28576,"clustered":false}
+{"timestamp":"2026-05-23T19:46:18.307Z","level":"info","message":"Worker started","pid":28576,"port":5000}
+{"timestamp":"2026-05-23T19:47:02.788Z","level":"info","message":"Starting in single-process mode","pid":3392,"clustered":false}
+{"timestamp":"2026-05-23T19:47:02.801Z","level":"info","message":"Worker started","pid":3392,"port":5000}
+{"timestamp":"2026-05-23T19:50:07.022Z","level":"info","message":"Starting in single-process mode","pid":6632,"clustered":false}
+{"timestamp":"2026-05-23T19:50:07.035Z","level":"info","message":"Worker started","pid":6632,"port":5000}
+{"timestamp":"2026-05-23T19:55:56.057Z","level":"info","message":"Starting in single-process mode","pid":1204,"clustered":false}
+{"timestamp":"2026-05-23T19:55:56.069Z","level":"info","message":"Worker started","pid":1204,"port":5000}
+{"timestamp":"2026-05-23T19:56:36.296Z","level":"info","message":"Starting in single-process mode","pid":5664,"clustered":false}
+{"timestamp":"2026-05-23T19:56:36.309Z","level":"info","message":"Worker started","pid":5664,"port":5000}
+{"timestamp":"2026-05-23T19:58:37.170Z","level":"info","message":"Starting in single-process mode","pid":18944,"clustered":false}
+{"timestamp":"2026-05-23T19:58:37.186Z","level":"info","message":"Worker started","pid":18944,"port":5000}
+{"timestamp":"2026-05-23T20:01:59.546Z","level":"error","message":"Unhandled request error","requestId":"1b742c49-a2ed-4b6a-88ff-19c19767b3f2","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T20:03:09.696Z","level":"error","message":"Unhandled request error","requestId":"87518de3-8ce5-4b70-88a8-ddf7faafb450","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T20:07:24.761Z","level":"error","message":"Unhandled request error","requestId":"4efd30e2-0834-4767-ba47-236922c39b43","path":"/api/v1/task","method":"POST","error":"user_id is required and must be a non-empty string"}
+{"timestamp":"2026-05-23T20:08:50.237Z","level":"info","message":"Starting in single-process mode","pid":3700,"clustered":false}
+{"timestamp":"2026-05-23T20:08:50.250Z","level":"info","message":"Worker started","pid":3700,"port":5000}
+{"timestamp":"2026-05-23T20:50:02.642Z","level":"error","message":"Unhandled request error","requestId":"43805122-8f30-4337-ac40-efa7279e75c4","path":"/api/v1/task","method":"POST","error":"Authorization token is required"}
+{"timestamp":"2026-05-23T20:50:02.886Z","level":"info","message":"Task processed","userId":"74c455b1-9b41-46d7-8791-5575a97f1be1","requestId":"f8e0a504-a7f7-4fe1-8eac-cfb8aecd0366","taskId":"b2e29147-ada7-44dd-811c-478938110ae7","status":"completed"}
+{"timestamp":"2026-05-23T20:51:21.171Z","level":"info","message":"Starting in single-process mode","pid":22368,"clustered":false}
+{"timestamp":"2026-05-23T20:51:21.186Z","level":"info","message":"Worker started","pid":22368,"port":5000}
+{"timestamp":"2026-05-23T21:02:49.598Z","level":"error","message":"Unhandled request error","requestId":"ec445c7b-aa33-4c46-ae2e-e1a06830bf5b","path":"/api/v1/task","method":"POST","error":"Authorization token is required"}
+{"timestamp":"2026-05-23T21:02:49.843Z","level":"info","message":"Task processed","userId":"79c84c55-916d-4149-9c11-2a8c779900af","requestId":"97aec545-4c4e-48d7-a834-c2527b73d8e7","taskId":"67eb4917-2227-48d7-84fe-b8df65e707e9","status":"completed"}
+{"timestamp":"2026-05-23T21:03:39.160Z","level":"info","message":"Worker started","pid":3492,"port":5000}
+{"timestamp":"2026-05-23T21:03:39.146Z","level":"info","message":"Starting in single-process mode","pid":3492,"clustered":false}
+{"timestamp":"2026-05-23T21:05:29.321Z","level":"error","message":"Unhandled request error","requestId":"2f520317-9f61-4fa5-bc63-2930c03400ea","path":"/api/auth/signup","method":"POST","error":"name, email, and password are required"}
+{"timestamp":"2026-05-23T21:08:23.064Z","level":"error","message":"Unhandled request error","requestId":"90c6e39e-b9a7-4c8f-876b-f0d50b38a70c","path":"/api/auth/login","method":"POST","error":"Invalid email or password"}
+{"timestamp":"2026-05-24T08:41:31.039Z","level":"info","message":"Task processed","userId":"f1a5df17-1865-43a9-93d7-3498174f9e59","requestId":"c0514721-c9e3-4099-a326-5a7770fa10d5","taskId":"e942df2a-09cd-400d-90bf-70d3a52412db","status":"completed"}
+{"timestamp":"2026-05-24T17:09:40.638Z","level":"info","message":"Starting in single-process mode","pid":14812,"clustered":false}
+{"timestamp":"2026-05-24T17:09:40.651Z","level":"info","message":"Worker started","pid":14812,"port":5000}
+{"timestamp":"2026-05-24T17:12:35.263Z","level":"info","message":"Starting in single-process mode","pid":14888,"clustered":false}
+{"timestamp":"2026-05-24T17:12:35.279Z","level":"info","message":"Worker started","pid":14888,"port":5000}
+{"timestamp":"2026-05-24T17:15:34.657Z","level":"error","message":"Unhandled request error","requestId":"fab9c5be-d11b-4881-879f-30c67f9f728e","path":"/api/dashboard/overview","method":"GET","error":"User not found for token"}
+{"timestamp":"2026-05-24T17:15:47.427Z","level":"error","message":"Unhandled request error","requestId":"7a73e274-4782-4c61-a6b9-2437197ce23e","path":"/api/dashboard/overview","method":"GET","error":"User not found for token"}
+{"timestamp":"2026-05-24T17:20:15.011Z","level":"info","message":"Starting in single-process mode","pid":1472,"clustered":false}
+{"timestamp":"2026-05-24T17:20:15.031Z","level":"info","message":"Worker started","pid":1472,"port":5000}
+{"timestamp":"2026-05-25T07:57:48.538Z","level":"error","message":"Unhandled request error","requestId":"9e1548a5-27bf-4ddf-a14a-1e602e948b96","path":"/api/dashboard/overview","method":"GET","error":"User not found for token"}
+{"timestamp":"2026-05-25T07:57:48.568Z","level":"error","message":"Unhandled request error","requestId":"76794b8c-6db9-469e-bd2a-d74e76d4f2ff","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:57:48.583Z","level":"error","message":"Unhandled request error","requestId":"cc64ea1b-5355-4b5e-b482-22d1ad01d14a","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:57:48.597Z","level":"error","message":"Unhandled request error","requestId":"285bcd25-c0dc-453a-9bc3-213b575ec406","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:58:12.024Z","level":"error","message":"Unhandled request error","requestId":"59fbc7bf-a147-4e1a-af55-d46da4a2e864","path":"/api/dashboard/overview","method":"GET","error":"User not found for token"}
+{"timestamp":"2026-05-25T07:58:12.062Z","level":"error","message":"Unhandled request error","requestId":"b246cae5-a145-4a0c-96f7-4d7404ceb1a6","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:58:12.078Z","level":"error","message":"Unhandled request error","requestId":"347e812d-e43b-41a2-b8ee-640259fde1be","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:58:12.104Z","level":"error","message":"Unhandled request error","requestId":"c078aaee-e74d-42d0-8cb7-e3c8db1e8f29","path":"/api/dashboard/overview","method":"GET","error":"Authorization token is required"}
+{"timestamp":"2026-05-25T07:59:00.156Z","level":"error","message":"Unhandled request error","requestId":"ccf21ab1-e711-4755-9976-78c53c5b31c7","path":"/api/auth/login","method":"POST","error":"Invalid email or password"}
+{"timestamp":"2026-05-25T08:00:56.438Z","level":"info","message":"Task processed","userId":"452c5a3d-f0cf-457b-b5bd-3b7603eaca87","requestId":"fa6a3bfa-f2db-4001-9c40-b45d86011829","taskId":"5608e154-9394-460d-8b8b-e303039ed35a","status":"completed"}
+{"timestamp":"2026-06-12T07:26:05.458Z","level":"info","message":"Starting in single-process mode","pid":22176,"clustered":false}
+{"timestamp":"2026-06-12T07:26:05.476Z","level":"info","message":"Worker started","pid":22176,"port":5000}
+{"timestamp":"2026-06-12T07:28:28.533Z","level":"info","message":"Task processed","userId":"9551840b-29b3-4492-a030-bfe6542568ce","requestId":"46d6b945-2462-4d39-b0fa-d400769a9593","taskId":"93c1fbb5-b57b-4cd3-bc0c-7a670a642b96","status":"completed"}
+{"timestamp":"2026-06-12T07:46:08.332Z","level":"error","message":"Unhandled request error","requestId":"7310b108-0c82-4342-b696-d4c2a6128ebc","path":"/api/auth/signup","method":"POST","error":"An account with this email already exists"}
+{"timestamp":"2026-06-12T08:06:11.019Z","level":"info","message":"Task processed","userId":"9551840b-29b3-4492-a030-bfe6542568ce","requestId":"9d0d7fbf-4bfc-43e1-b3d8-a4f30a4a8021","taskId":"c9e87f30-f514-4760-b0e6-a94d57338dc9","status":"completed"}
+{"timestamp":"2026-06-12T08:06:15.337Z","level":"info","message":"Task processed","userId":"9551840b-29b3-4492-a030-bfe6542568ce","requestId":"0f071d1f-1680-414a-a557-438b6f92f1aa","taskId":"b276dbd0-b23e-4a71-b30c-c14c335a40fd","status":"completed"}

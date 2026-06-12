@@ -1,0 +1,44 @@
+{
+  "name": "assignmnet",
+  "version": "1.0.0",
+  "description": "",
+  "exports": "./index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "dev:single": "node --watch index.js",
+    "dev:server": "node --watch index.js",
+    "build": "vite build",
+    "start": "npm run build && node index.js",
+    "test": "node --test test/api.test.js",
+    "test:integration": "node --test test/redis.integration.test.js",
+    "test:all": "node --test test/api.test.js test/redis.integration.test.js",
+    "lint": "node scripts/lint.js",
+    "audit": "npm audit --audit-level=moderate"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "bcryptjs": "^3.0.3",
+    "chart.js": "^4.5.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "framer-motion": "^12.40.0",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "react": "^19.2.6",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.15.1",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@vitejs/plugin-react": "^6.0.2",
+    "tailwindcss": "^4.3.0",
+    "vite": "^8.0.14"
+  }
+}

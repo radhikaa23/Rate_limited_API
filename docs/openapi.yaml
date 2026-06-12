@@ -1,0 +1,308 @@
+openapi: 3.1.0
+info:
+  title: Rate Limited Task API
+  version: 1.0.0
+  description: |
+    A Redis-backed API that rate-limits per-user task submissions and queues overflow tasks.
+servers:
+  - url: http://localhost:5000
+paths:
+  /health:
+    get:
+      summary: Health check
+      description: Returns success when the API can reach Redis.
+      responses:
+        '200':
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ok:
+                    type: boolean
+                    examples: [true]
+                required:
+                  - ok
+        '500':
+          description: Redis unavailable
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+  /ready:
+    get:
+      summary: Readiness check
+      description: Returns success when the API is ready to serve traffic and can reach Redis.
+      responses:
+        '200':
+          description: Ready
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  ready:
+                    type: boolean
+                    examples: [true]
+                required:
+                  - ready
+        '503':
+          description: Not ready
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+  /metrics:
+    get:
+      summary: Service metrics
+      description: Returns lightweight runtime counters for requests and task handling.
+      responses:
+        '200':
+          description: Metrics snapshot
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MetricsResponse'
+  /docs:
+    get:
+      summary: Swagger UI
+      description: Returns a browser-friendly Swagger UI page backed by the OpenAPI document.
+      responses:
+        '200':
+          description: Swagger UI HTML page
+          content:
+            text/html:
+              schema:
+                type: string
+  /api/v1/dead-letter/{userId}:
+    get:
+      summary: Dead-letter tasks for a user
+      description: Returns tasks that exhausted retry attempts and were moved to the dead-letter queue.
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Dead-letter queue contents
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DeadLetterResponse'
+  /docs/openapi.yaml:
+    get:
+      summary: OpenAPI document
+      description: Returns the OpenAPI YAML for this service.
+      responses:
+        '200':
+          description: OpenAPI document
+          content:
+            text/yaml:
+              schema:
+                type: string
+  /api/v1/task:
+    post:
+      summary: Submit a task for a user
+      description: |
+        Processes a task immediately when the user is within rate limits.
+        When the limit is exceeded, the task is queued for later processing.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TaskRequest'
+      responses:
+        '200':
+          description: Task processed immediately
+          headers:
+            X-Request-Id:
+              schema:
+                type: string
+            X-RateLimit-Limit-Second:
+              schema:
+                type: string
+            X-RateLimit-Limit-Minute:
+              schema:
+                type: string
+            X-RateLimit-Remaining-Second:
+              schema:
+                type: string
+            X-RateLimit-Remaining-Minute:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TaskAcceptedResponse'
+        '202':
+          description: Task queued because the user is rate-limited
+          headers:
+            X-Request-Id:
+              schema:
+                type: string
+            X-RateLimit-Limit-Second:
+              schema:
+                type: string
+            X-RateLimit-Limit-Minute:
+              schema:
+                type: string
+            X-RateLimit-Remaining-Second:
+              schema:
+                type: string
+            X-RateLimit-Remaining-Minute:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TaskQueuedResponse'
+        '400':
+          description: Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Unexpected error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+components:
+  schemas:
+    TaskRequest:
+      type: object
+      properties:
+        user_id:
+          type: string
+          minLength: 1
+          example: USER1
+      required:
+        - user_id
+    TaskAcceptedResponse:
+      type: object
+      properties:
+        message:
+          type: string
+          example: Task completed
+        requestId:
+          type: string
+        queued:
+          type: boolean
+          example: false
+        taskId:
+          type: string
+      required:
+        - message
+        - requestId
+        - queued
+        - taskId
+    TaskQueuedResponse:
+      type: object
+      properties:
+        message:
+          type: string
+          example: Rate limit exceeded. Task queued.
+        requestId:
+          type: string
+        queued:
+          type: boolean
+          example: true
+        taskId:
+          type: string
+      required:
+        - message
+        - requestId
+        - queued
+        - taskId
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+        requestId:
+          type: string
+      required:
+        - error
+        - requestId
+    MetricsResponse:
+      type: object
+      properties:
+        requestsTotal:
+          type: integer
+        tasksAccepted:
+          type: integer
+        tasksCompleted:
+          type: integer
+        tasksQueued:
+          type: integer
+        tasksDelayed:
+          type: integer
+        tasksRetried:
+          type: integer
+        tasksDeadLettered:
+          type: integer
+        taskFailures:
+          type: integer
+        requestErrors:
+          type: integer
+        uptimeSeconds:
+          type: integer
+        timestamp:
+          type: string
+      required:
+        - requestsTotal
+        - tasksAccepted
+        - tasksCompleted
+        - tasksQueued
+        - tasksDelayed
+        - tasksRetried
+        - tasksDeadLettered
+        - taskFailures
+        - requestErrors
+        - uptimeSeconds
+        - timestamp
+    DeadLetterTask:
+      type: object
+      properties:
+        taskId:
+          type: string
+        userId:
+          type: string
+        requestId:
+          type: string
+        queuedAt:
+          type: integer
+        retryCount:
+          type: integer
+        lastError:
+          type: string
+        deadLetteredAt:
+          type: integer
+      required:
+        - taskId
+        - userId
+        - requestId
+        - queuedAt
+        - retryCount
+        - lastError
+        - deadLetteredAt
+    DeadLetterResponse:
+      type: object
+      properties:
+        userId:
+          type: string
+        count:
+          type: integer
+        tasks:
+          type: array
+          items:
+            $ref: '#/components/schemas/DeadLetterTask'
+      required:
+        - userId
+        - count
+        - tasks
